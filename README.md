@@ -4,8 +4,6 @@
 
 **Software builder from Bangladesh**
 
-Incoming undergraduate student at Busan University of Foreign Studies (BUFS), South Korea — Spring 2027
-
 [MuteNoise](https://github.com/Saifbro01/MuteNoise) · [Hangul 60](https://hangul60.pages.dev/) · [Telegram Bot](https://t.me/Allmediadownloader7bot)
 
 </div>
@@ -48,7 +46,6 @@ A Telegram bot for downloading videos and media from YouTube, TikTok, Instagram,
 
 ## Currently
 
-- Preparing to begin undergraduate studies at **Busan University of Foreign Studies**, South Korea (Spring 2027)
 - Improving **MuteNoise** so anyone can sound clear on calls, on any PC
 - Building and growing **Hangul 60** for Korean learners
 
